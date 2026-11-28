@@ -89,8 +89,7 @@ public class LectorEscenaJsonTest {
         /* Act y Assert
         Ocupamos assertThrowa para verificar que algo falle,
         es decir que una operacion lance la excepcion que determinamos.
-        */ 
-
+        */
 
        /*
        IllegalArgumentException.class -> Excepcion que esperamos que ocurra
