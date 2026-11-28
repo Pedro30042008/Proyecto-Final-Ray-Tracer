@@ -20,4 +20,3 @@ Compilacion y ejecucion
 mvn clean package
 
 java -jar raytracer.jar escena.json salida.ppm [--trabajadores N]
-
