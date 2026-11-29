@@ -64,12 +64,11 @@ public class LectorArgsTerminal {
      * @param args arreglo que contiene los argumentos de la terminal.
      */
     private void leerArgs(String[] args) {
-	/* Si no tenemos argumentos en la terminal. */
-	if (args.length == 0)
-	    throw new IllegalArgumentException("Uso: java -jar raytracer.jar escena.json salida.ppm [--trabajadores N]");
-
-	/* Intentamos leer los argumntos y validarlos. */
+        /* Intentamos leer los argumntos y validarlos. */
 	try {
+	    /* Si no tenemos argumentos en la terminal. */
+	    if (args.length == 0)
+		throw new IllegalArgumentException("Uso: java -jar raytracer.jar escena.json salida.ppm [--trabajadores N]");
 	    /* Recorremos los argumentos de la terminal. */
 	    for(int i = 0; i < args.length ; i++){
 		/* Obtenemos un argumento de la terminal. */

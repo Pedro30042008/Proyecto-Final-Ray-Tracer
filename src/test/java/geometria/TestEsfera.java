@@ -64,6 +64,13 @@ public class TestEsfera {
         assertThrows(IllegalArgumentException.class,
 		     () -> new Esfera(centro, -1, color));
 	
+	// Esfera con radio infinito o no real no está bien definida.
+        assertThrows(IllegalArgumentException.class,
+		     () -> new Esfera(centro, Double.POSITIVE_INFINITY, null));
+
+	assertThrows(IllegalArgumentException.class,
+		     () -> new Esfera(centro, Double.NaN, null));
+	
 	// Esfera con centro null no está bien definida.
         assertThrows(IllegalArgumentException.class,
 		     () -> new Esfera(null, radio, color));
@@ -122,6 +129,13 @@ public class TestEsfera {
 	// Esfera con radio negativo no está bien definida.
         assertThrows(IllegalArgumentException.class,
 		     () -> esfera.setRadio(-1));
+
+	// Esfera con radio infinito o no real no está bien definida.
+        assertThrows(IllegalArgumentException.class,
+		     () -> esfera.setRadio(Double.POSITIVE_INFINITY));
+
+	assertThrows(IllegalArgumentException.class,
+		     () -> esfera.setRadio(Double.NaN));
 	
 	// Esfera con centro null no está bien definida.
         assertThrows(IllegalArgumentException.class,
