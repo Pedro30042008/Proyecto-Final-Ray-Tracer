@@ -75,8 +75,12 @@ public class Main {
             Thread.currentThread().interrupt();
             System.err.println("El renderizado fue interrumpido.");
 	    System.exit(1);
-        }
+	/* En caso de algún error que no pudimos detectar se atrapa la excepcion. */
+        } catch (Exception e) {
+	    /* Notificamos el problema y teerminamos. */
+	    System.err.println("Error: " + e.getMessage());
+	    System.exit(1);
+	}
 
     }//FIN MAIN
-    
 }//FIN CLASS
